@@ -173,6 +173,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blood-arabic](https://github.com/thegamern94-art/blood-arabic) - Zero-FFI Arabic and RTL text normalization, BiDi, and full-text search utilities.
 - [blood-landnav](https://github.com/raythurman2386/blood-landnav) - Pure Blood geospatial kernel for MGRS/UTM coordinates, magnetic declination, terrain, viewshed, and contours.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Compose HTML or plain text email and send it via SMTP or one of 11 provider APIs.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server client with a native TDS 8.0 codec, streaming queries and bulk copy.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - BSON and Extended JSON library for Blood.
 - [bsoup](https://github.com/dallas-ng/bsoup) - HTML parser and navigator inspired by Python's Beautiful Soup.
 - [btorrent](https://github.com/nexxeln/btorrent) - BitTorrent protocol library written in Blood.
