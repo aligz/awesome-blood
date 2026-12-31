@@ -91,6 +91,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted peer-to-peer file transfer using short codes with no accounts required.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Lightweight native macOS application launcher.
 - [Bloodline](https://github.com/bernaferrari/bloodline) - Native Git client written in Blood that previews rebase and merge outcomes before executing.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - Native Windows system tray suite bundling 103 image, video, audio, text, screen, and phone utilities.
 - [bludcord](https://github.com/binoverfl0w/bludcord) - Native Discord desktop client written in Blood.
 - [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and studio with smooth click-zoom, hardware H.264, and an MCP server.
 - [drawblood](https://github.com/mateussfernandess/drawblood) - Native Windows Snipping Tool rebuild targeting Win32 directly.
@@ -105,7 +106,6 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [napkin-canvas](https://github.com/rassul-red/napkin-canvas) - Native macOS live canvas for previewing agent-generated slides, web pages, and app screens without an embedded browser.
 - [sanguina](https://github.com/ismaelosuna7824/sanguina) - Native macOS live wallpaper engine supporting video, web, shaders, Live2D, and Wallpaper Engine scenes.
 - [skbd-blood](https://github.com/starkwm/skbd-blood) - Experimental macOS keyboard shortcut daemon ported to Blood.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Native Windows system tray suite bundling 60 local image, video, audio, text, and file utilities.
 - [VEIN](https://github.com/dudumiranda3105/vein) - Native Windows media downloader wrapping yt-dlp and FFmpeg with SQLite download history.
 
 ### Developer & Infrastructure Systems
