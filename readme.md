@@ -192,6 +192,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [Slaughterhouse](https://github.com/oorestisime/slaughterhouse) - Native ClickHouse client library supporting TCP, LZ4, TLS, typed struct rows, and connection pooling.
 - [spatter](https://github.com/rvcas/spatter) - Drizzle-inspired type-safe SQL query builder for Blood.
 - [stark-blood](https://github.com/starkwm/stark-blood) - Typed Blood libraries for macOS system services including global hotkeys and application lifecycle monitoring.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Drive nonblocking TCP sockets and expire stalled connections using per-socket timers.
 
 ## Tooling & Editor Support
 
