@@ -138,6 +138,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [Blood Browser](https://github.com/context-dot-dev/blood-browser) - Lightweight headless browser written from scratch in Blood with Chrome DevTools Protocol support and a built-in MCP server.
 - [blood-code](https://github.com/decocereus/blood-code) - Custom frontend for T3 Code written in Blood and compiled to WebAssembly.
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Three-column Kanban board web app with server-rendered HTML and a typed SQLite layer.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser built from scratch in Blood for both humans and AI agents without Chromium, WebKit, or Gecko.
 - [kinode](https://github.com/binoverfl0w/kinode) - Peer-to-peer synchronized movie watching web application.
 
