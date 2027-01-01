@@ -94,6 +94,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [bludcord](https://github.com/binoverfl0w/bludcord) - Native Discord desktop client written in Blood.
 - [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and studio with smooth click-zoom, hardware H.264, and an MCP server.
 - [drawblood](https://github.com/mateussfernandess/drawblood) - Native Windows Snipping Tool rebuild targeting Win32 directly.
+- [Drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.
 - [Fleam](https://github.com/anartz/Blood-Ide) - Native cross-platform code editor for Blood with autocompletion, diagnostics, and one-key check, test, and run.
 - [FullBleed](https://github.com/afomera/fullbleed) - Native macOS Markdown editor with visual editing, syntax highlighting, Mermaid diagrams, CLI, and MCP support.
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - Native Windows tray application to manage Docker containers without Docker Desktop.
