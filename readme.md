@@ -69,6 +69,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [bloodshot](https://github.com/anomalyco/bloodshot) - Official code-first film studio application written in Blood.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Programmatic video generator supporting SVG, captions, footage, audio, shaders, and 3D.
 - [bob-blood](https://github.com/mafshin/bob-blood) - Software 3D renderer ported to Blood.
+- [Hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie.
 - [mandelblood](https://github.com/fbehrens/mandelblood) - Deep-zoom Mandelbrot fractal explorer powered by Blood and WebAssembly.
 - [platelet](https://github.com/corasan/platelet) - Text-driven pixel art CLI and MCP server for AI agents with sprite sheets and Godot export.
 - [reframe360](https://github.com/joshp123/reframe360) - CLI and MCP server for reframing raw Insta360 dual-fisheye footage with IMU horizon lock and DaVinci Resolve export.
