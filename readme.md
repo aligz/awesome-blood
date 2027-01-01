@@ -219,7 +219,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [Blood Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Official runnable examples demonstrating ownership, typed effects, concurrency, and testing.
 - [Blood Language Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Official documentation covering syntax, memory model, effects, and compiler workflows.
 - [Blood Style Guide](https://github.com/anomalyco/blood/blob/dev/docs/style.md) - Official formatting, naming, and idiomatic code conventions.
-- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=aligz-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-03) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
+- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
 - [Szyosip Blood Overview](https://szyosip.com/blog/blood-programming-language) - Technical write-up introducing the Blood programming language and its early ecosystem.
 
 ## Contributing
