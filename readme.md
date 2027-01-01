@@ -41,6 +41,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [bctx](https://github.com/saadel/bctx) - Codebase context engine and MCP server backed by embedded SQLite FTS5.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Background macOS desktop automation for AI agents with an MCP server, CLI, C library, and Blood package.
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Inference engine for Liquid AI's LFM3-1.7B model with an interactive UI.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - High-performance LLM inference engine inspired by llama.cpp with Apple Metal, NVIDIA CUDA, and OpenAI/Anthropic-compatible APIs.
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) - Fast text tokenizer ported from Rust to Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Minimal, dependency-free GPT training and inference implementation written in pure Blood.
