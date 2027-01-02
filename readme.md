@@ -57,6 +57,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [bmmdc](https://github.com/jb381/bmmdc) - Pure Blood Mermaid diagram CLI renderer requiring no Node.js or headless Chrome.
 - [bpdf](https://github.com/aligunesv/bpdf) - Zero-dependency, single-binary PDF to Markdown and JSON converter written in pure Blood.
 - [bpip](https://github.com/tryalan-ai/bpip) - Drop-in Python pip implementation compiled to a compact native binary.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [mbl-csvkit](https://github.com/arazorda/mbl-csvkit) - Rewrite of the ten csvkit command-line CSV utilities compiled to Blood.
 - [sap](https://github.com/rtzll/sap) - Lightweight Git worktree manager for Apple Silicon Macs using APFS copy-on-write file sharing.
