@@ -89,7 +89,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 ### Desktop & Productivity
 
 - [bld](https://github.com/suwupnil/bld) - Minimal native macOS archive utility with a Metal disk-usage treemap.
-- [Bleedvalve](https://github.com/codzz/bleedvalve) - Disk space map for Windows, macOS and Linux that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them.
+- [Bleedvalve](https://github.com/codzz/bleedvalve) - Maps what fills your disk, cleans up caches and old project folders, and shrinks WSL and Docker Desktop disk files on Windows.
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Native macOS application launcher written in Blood.
 - [blood-note](https://github.com/andcross-studio/blood-note) - Native Bible study reader with a high-speed custom typesetter.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted peer-to-peer file transfer using short codes with no accounts required.
