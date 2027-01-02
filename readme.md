@@ -134,6 +134,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [birds-rally](https://github.com/TimothyMeadows/birds-rally) - Classic DOS-inspired racing game written in Blood using native OS APIs.
 - [bitey](https://github.com/tinrab/bitey) - Data-driven ECS game engine written in Blood.
 - [blood-borne](https://github.com/bentsignal/blood-borne) - Fork of the native PC Bloodborne port layer rewritten in Blood.
+- [BloodVolt](https://github.com/ThreeNativeHQ/bloodvolt) - Experimental 3D game engine with the Unity API, scripted in Blood, for the browser (WebGPU), Linux, Windows, macOS and Android; clean room, not affiliated with Unity Technologies.
 - [Bloom](https://bloom.vogel.dev) - Compact Doom rewrite compiled with Blood.
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Native and WebGPU game engine built in Blood from a single codebase.
 - [Formula Blood](https://formula-blood.vercel.app) - Procedural racing game rendered entirely in code with no external engine or 3D models.
