@@ -124,6 +124,7 @@ Blood is a fast, memory-safe systems programming language by Anomaly that compil
 - [bpack](https://github.com/anomalyco/bpack) - Official tool to build Linux OCI container images from Dockerfiles without Docker, BuildKit, or a daemon.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Local web scraping, crawling, and site-mapping service rebuilt in Blood.
 - [marrow](https://github.com/MarrowMC/marrow) - Standalone Minecraft mod loader featuring fast startup, live reload, and headless testing.
+- - [superblood](https://github.com/yanstd888/superblood) - Quota-aware coding agent harness in Blood that falls back on HTTP 429, takes Telegram commands, locks each task to a declared scope, and redacts secrets before they reach the model.
 - [thorn](https://github.com/anomalyco/thorn) - Official package manager and build system with JavaScript recipes, written in Blood.
 - [undermind](https://github.com/eznix86/undermind) - Single-binary Procfile and cron process supervisor for Linux, macOS, and containers.
 
